@@ -1,8 +1,8 @@
 {
-  "asset": "action-pi-knulli-v1.0.9-crc-ko.img.xz",
-  "bytes": 2137681248,
-  "sha256": "024d66a3645bb265db752044d9a89920f7193a6743093247f091a6e7c032168a",
+  "asset": "action-pi-knulli-v1.0.10-crc-ko.img.xz",
+  "bytes": 2142983140,
+  "sha256": "abc1512fed0dd54a8fe94a71cf984bd01d4ebcc01ed8cf963686d319dba5c648",
   "image_bytes": 6069178368,
-  "image_sha256": "0702b8b3734c97d5b4b3223f0a121a75c7a5802cef594bef1c958fdcb609b304",
+  "image_sha256": "bb8d174981e89582e842b86c2a45ff884a37d953ebb2f70432c391c04a34c9ba",
   "xz_integrity": "passed"
 }

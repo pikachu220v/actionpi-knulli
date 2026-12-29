@@ -59,3 +59,7 @@ If Wi-Fi fails, leave that boot unchanged and run tools/ActionPi-WiFi-Diagnostic
 ## Ozone or menu-startup issues
 
 v1.0.1 forced ordinary cores through SDL2 and retained a stale menu BOOT expectation. v1.0.2 fixes both paths. Use the complete v1.0.2 image rather than swapping BOOT alone or removing the safety guard. This does not establish compatibility with every later PortMaster version, individual port or board variant.
+
+## v1.0.10 — 2026-12-29
+
+For exit issues, select the original flycast core. Check /tmp/actionpi-easycast.log and /userdata/system/easycast/exit.log.

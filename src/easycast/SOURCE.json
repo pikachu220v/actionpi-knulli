@@ -1,0 +1,8 @@
+{
+  "upstream": "https://github.com/artmanul7/easycast/commit/5b5982c1a944b2e35f7f189901ffd47ee6c14c28",
+  "archive": "easycast-v1.0.10-sources.tar.xz",
+  "bytes": 135806116,
+  "archive_sha256": "0dea15fd01698a522f879c55711c26ad4aff0c24cf5214f560bd9b996bce6a9f",
+  "binary_sha256": "50d576becfada2dbd40f660cad7b84ca77a41a9f3b65e6257bcc55c1c7a66db3",
+  "license": "GPL-2.0; see source tree for dependency terms"
+}

@@ -15,8 +15,8 @@ Choose your edition:
 
 | Edition | Release download |
 | --- | --- |
-| Standard / 일반판 | [Action Pi Knulli v1.0.9](https://github.com/pikachu220v/actionpi-knulli/releases/tag/v1.0.9) |
-| 한국 사용자용 CRC 무시 코어 적용판 | [CRC 적용판 v1.0.9 다운로드](https://github.com/pikachu220v/actionpi-knulli/releases/tag/v1.0.9-crc-ko) |
+| Standard / 일반판 | [Action Pi Knulli v1.0.10](https://github.com/pikachu220v/actionpi-knulli/releases/tag/v1.0.10) |
+| 한국 사용자용 CRC 무시 코어 적용판 | [CRC 적용판 v1.0.10 다운로드](https://github.com/pikachu220v/actionpi-knulli/releases/tag/v1.0.10-crc-ko) |
 
 Use the `.img.xz` asset and matching SHA256 file. Extract the image if your flashing
 application does not accept XZ, then write the image to the **whole SD card**.
@@ -106,6 +106,13 @@ that helped establish the vendor-stack direction.
 
 ## Release history
 
+### v1.0.10 changes
+
+- **Dreamcast → Flycast → easycast** adds EasyCast as an optional standalone emulator in the game's advanced settings. Existing Flycast choices remain available.
+- Vulkan rotates the game and menu together. Click **L3** for settings and use **SELECT+START** to exit. EasyCast has its own VMU and settings. Back up saves before switching emulators.
+- EasyCast uses six GPU clock steps on the tested board. The launcher restores the prior GPU policy and upper limit two seconds after detecting the Mali menu. CPU scheduling stays automatic.
+- The tester reported smooth gameplay at 1.5× and a successful return to the game list. Performance varies by scene and game.
+
 ### v1.0.9 changes
 
 - **Flycast standalone now defaults to Vulkan:** the regular standalone entry launches the Action Pi build based on official Flycast v2.7. Existing RetroArch standard/VL/Xtreme cores remain available.
@@ -192,8 +199,8 @@ Wi-Fi reboot persistence, AIC/RTL8723DS support, emulator/tool/game rotation and
 
 ## Downloads / 다운로드
 
-### [일반판 v1.0.9 / Standard edition](https://github.com/pikachu220v/actionpi-knulli/releases/tag/v1.0.9)
+### [일반판 v1.0.10 / Standard edition](https://github.com/pikachu220v/actionpi-knulli/releases/tag/v1.0.10)
 
-### [한국 사용자용 — CRC 무시 코어 적용판 v1.0.9](https://github.com/pikachu220v/actionpi-knulli/releases/tag/v1.0.9-crc-ko)
+### [한국 사용자용 — CRC 무시 코어 적용판 v1.0.10](https://github.com/pikachu220v/actionpi-knulli/releases/tag/v1.0.10-crc-ko)
 
 CRC 무시 코어: [dsno님 자료](https://dsno.tistory.com/m/). [CRC판 한국어 안내](docs/CRC_KOREAN.ko.md).

@@ -250,6 +250,13 @@ The user confirmed the latest standalone game buttons, D-pad, sticks, L3 menu an
 
 The user confirmed the START compatibility fix, followed by normal operation of the merged stick and D-pad input on the device. A focused host check covered held-source release ordering, diagonals, opposite directions, deadzone, inversion, disconnect, START preservation and bypass in true analog mode. Final r2 images have not been freshly flashed.
 
+## v1.0.10 — 2026-12-29
+
+- **Dreamcast → Flycast → easycast** adds EasyCast as an optional standalone emulator in the game's advanced settings. Existing Flycast choices remain available.
+- Vulkan rotates the game and menu together. Click **L3** for settings and use **SELECT+START** to exit. EasyCast has its own VMU and settings. Back up saves before switching emulators.
+- EasyCast uses six GPU clock steps on the tested board. The launcher restores the prior GPU policy and upper limit two seconds after detecting the Mali menu. CPU scheduling stays automatic.
+- The tester reported smooth gameplay at 1.5× and a successful return to the game list. Performance varies by scene and game.
+
 ## v1.0.9 — 2026-11-03
 
 - **Flycast standalone now defaults to Vulkan:** the regular standalone entry launches the Action Pi build based on official Flycast v2.7. Existing RetroArch standard/VL/Xtreme cores remain available.

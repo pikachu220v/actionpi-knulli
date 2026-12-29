@@ -6,7 +6,7 @@
 ## 다운로드
 
 [Releases](https://github.com/pikachu220v/actionpi-knulli/releases)의
-**Action Pi Knulli v1.0.9 이미지**를 사용하세요. `.img.xz`와 체크섬을 제공합니다.
+**Action Pi Knulli v1.0.10 이미지**를 사용하세요. `.img.xz`와 체크섬을 제공합니다.
 압축 이미지를 지원하지 않는 프로그램에서는 먼저 압축을 풀고 SD 전체에 굽습니다.
 선택한 SD의 내용은 지워집니다.
 
@@ -14,8 +14,8 @@
 
 | 종류 | 선택 |
 | --- | --- |
-| 기본 배포판 | [일반판 v1.0.9](https://github.com/pikachu220v/actionpi-knulli/releases/tag/v1.0.9) |
-| CRC 무시 코어 적용판 | [한국 사용자용 별도 릴리스](https://github.com/pikachu220v/actionpi-knulli/releases/tag/v1.0.9-crc-ko) · [상세 안내](docs/CRC_KOREAN.ko.md) |
+| 기본 배포판 | [일반판 v1.0.10](https://github.com/pikachu220v/actionpi-knulli/releases/tag/v1.0.10) |
+| CRC 무시 코어 적용판 | [한국 사용자용 별도 릴리스](https://github.com/pikachu220v/actionpi-knulli/releases/tag/v1.0.10-crc-ko) · [상세 안내](docs/CRC_KOREAN.ko.md) |
 
 CRC 적용판은 FBNeo·MAME2003 Plus와 재부팅 자동 적용을 추가한 변형입니다. 두 판의 체크섬이 다릅니다. CRC 무시 코어는 **[dsno님 자료](https://dsno.tistory.com/m/)**를 사용했습니다.
 
@@ -66,6 +66,13 @@ Knulli 보드 구성은 상위 프로젝트의 [Action Pi 보드 설정](https:/
 모든 구성요소를 이 저장소만으로 완전히 재빌드할 수 있다고 주장하지 않습니다.
 
 ## 버전별 업데이트
+
+### v1.0.10 변경 사항
+
+- 드림캐스트 게임별 고급 설정에서 **에뮬레이터 Flycast → 코어 easycast**를 선택하면 EasyCast 스탠드얼론으로 실행됩니다. 기존 Flycast와 코어 선택지도 유지됩니다.
+- Vulkan으로 게임과 메뉴 방향을 보정했습니다. **L3**로 설정을 열고 **SELECT+START**로 종료합니다. EasyCast는 전용 메모리 카드(VMU)와 설정을 사용합니다. 기존 세이브는 전환 전에 백업하세요.
+- 시험 기기에서 GPU 6단계 자동 조절을 활성화했습니다. Mali 메뉴 복귀를 감지하고 2초 뒤 원래 GPU 정책과 클럭 상한을 복원합니다. CPU 코어 배치는 운영체제가 맡습니다.
+- 사용자가 1.5배 해상도에서 부드러운 구동과 게임 목록 복귀를 확인했습니다. 성능은 게임과 장면에 따라 달라집니다.
 
 ### v1.0.9 변경 사항
 
@@ -153,8 +160,8 @@ AIC·RTL8723DS Wi-Fi 지원과 재부팅 후 연결, 에뮬레이터·도구·�
 
 ## Downloads / 다운로드
 
-### [일반판 v1.0.9 / Standard edition](https://github.com/pikachu220v/actionpi-knulli/releases/tag/v1.0.9)
+### [일반판 v1.0.10 / Standard edition](https://github.com/pikachu220v/actionpi-knulli/releases/tag/v1.0.10)
 
-### [한국 사용자용 — CRC 무시 코어 적용판 v1.0.9](https://github.com/pikachu220v/actionpi-knulli/releases/tag/v1.0.9-crc-ko)
+### [한국 사용자용 — CRC 무시 코어 적용판 v1.0.10](https://github.com/pikachu220v/actionpi-knulli/releases/tag/v1.0.10-crc-ko)
 
 CRC 무시 코어: [dsno님 자료](https://dsno.tistory.com/m/). [CRC판 한국어 안내](docs/CRC_KOREAN.ko.md).

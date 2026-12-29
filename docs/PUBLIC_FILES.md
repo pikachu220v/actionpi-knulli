@@ -88,6 +88,10 @@ Yaba Sanshiro 1.20.51 GLES is stored in BOOT ACTIONPI_FIXES/saturn and launched 
 
 Image refresh r2 merges both input fixes without increasing the v1.0.8 release version. The player1.pad path honors padmode; in ordinary mode a sampler merges saved physical direction/analogx/analogy bindings into digital directions, with exclusive ownership of those four buttons to avoid cross-source releases. L3, FPS, audio and GLES rotation remain intact. tools/package-v1.0.8-r2.py changes only the Saturn executable and payload.json in the existing v1.0.8 image, retaining the base rootfs, settings archive and other emulators. Filenames identify r2; original tags are not moved. Updated Release documentation links are pinned to this source commit. The full source asset is saturn-standalone-1.20.51-v1.0.8-r2-sources.tar.xz.
 
+## v1.0.10 — 2026-12-29
+
+[EasyCast source and build notes](../src/easycast/README.md) · easycast-v1.0.10-sources.tar.xz · GPL-2.0 · [EasyCast](https://github.com/artmanul7/easycast/commit/5b5982c1a944b2e35f7f189901ffd47ee6c14c28)
+
 ## v1.0.9
 
 Yaba Sanshiro 1.20.51 GLES is stored in BOOT ACTIONPI_FIXES/saturn and launched by actionpi_app_launcher.py. Its writable HOME is /userdata/system/configs/yabasanshiro-1.20.51. The runner initializes missing input mappings from ES, copies the real L3 binding and uses the existing output rotation helper. The native ARM64 JIT replaces the former 1.9.0 shim. The volume hook preserves the user volume. The original inherited binary remains inside the read-only base rootfs but is not the normal execution route. tools/package-v1.0.9.py adds five BOOT files and version metadata to the clean v1.0.8 image; the settings archive, base rootfs, Mali, Wi-Fi, PPSSPP, Flycast and ZRAM remain byte-identical. Full modified application source, libchdr, notices and build references are attached as saturn-standalone-1.20.51-v1.0.9-sources.tar.xz; see src/saturn-standalone for dependencies and rebuild requirements. This does not establish exact source provenance for all inherited firmware binaries.

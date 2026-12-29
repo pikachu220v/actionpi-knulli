@@ -1,12 +1,12 @@
 {
-  "version": "v1.0.9",
+  "version": "v1.0.10",
   "edition": "crc-ko",
-  "release_tag": "v1.0.9-crc-ko",
-  "image": "action-pi-knulli-v1.0.9-crc-ko.img",
+  "release_tag": "v1.0.10-crc-ko",
+  "image": "action-pi-knulli-v1.0.10-crc-ko.img",
   "bytes": 6069178368,
-  "sha256": "0702b8b3734c97d5b4b3223f0a121a75c7a5802cef594bef1c958fdcb609b304",
-  "base_image": "action-pi-knulli-v1.0.9.img",
-  "base_sha256": "cef5a6a24dc71286cbf77698a7e0b86bbe096244b714c7a1a50cc075b581202b",
+  "sha256": "bb8d174981e89582e842b86c2a45ff884a37d953ebb2f70432c391c04a34c9ba",
+  "base_image": "action-pi-knulli-v1.0.10.img",
+  "base_sha256": "c49f2bfbdbfdf9f6a132666342ff5db644753479981ec268d3c4490a31db41d1",
   "cores": {
     "fbneo_libretro.so": {
       "bytes": 83514112,
@@ -19,7 +19,7 @@
   },
   "startup": "S99userservices -> /userdata/system/custom.sh -> custom-cores/load.py; bind mounts; no save-overlay",
   "mame2003_plus_alias": "mame078plus_libretro.so when present",
-  "default_settings": "Same clean English defaults as standard v1.0.9; Wi-Fi and ZRAM off; no saved personal network",
+  "default_settings": "Same clean English defaults as standard v1.0.10; Wi-Fi and ZRAM off; no saved personal network",
   "games_included": false,
   "additional_personal_bios_included": false,
   "save_overlay_required": false,
@@ -29,7 +29,7 @@
     "crc_arcade_cores_preserved": true,
     "kernel_mali_wifi_ppsspp_zram_unchanged": true,
     "private_configuration_copied": false,
-    "unchanged_bytes_compared": 5880160256,
+    "unchanged_bytes_compared": 5866860544,
     "old_images_unchanged": true,
     "boot_and_userdata_payload_readback": true
   },
@@ -41,7 +41,7 @@
     "url": "https://dsno.tistory.com/m/",
     "identified_by": "user"
   },
-  "packaging_source_image": "action-pi-knulli-v1.0.8-crc-ko-r2.img",
+  "packaging_source_image": "action-pi-knulli-v1.0.9-crc-ko.img",
   "ppsspp_version": "1.20.4",
   "zram_default_enabled": false,
   "bennugd": {
@@ -51,5 +51,23 @@
   },
   "saturn_standalone_version": "1.20.51",
   "flycast_standalone_version": "2.7",
-  "flycast_standalone_renderer": "vulkan"
+  "flycast_standalone_renderer": "vulkan",
+  "packaging_source_sha256": "0702b8b3734c97d5b4b3223f0a121a75c7a5802cef594bef1c958fdcb609b304",
+  "changed_files": {
+    "ACTIONPI_FIXES/retroarch_rotation_launcher.py": "8718dc9ddcfcc723394f4707ce27014e0b4e9aac0cccd2a4837846db74b90795",
+    "ACTIONPI_FIXES/actionpi_ui_fixes.py": "01bf2c29e0a888786d3c97388db985a157acaf0e571ad17d526589fc602d2044",
+    "MALI_MENU_TRIAL/retroarch_rotation_launcher.py": "8718dc9ddcfcc723394f4707ce27014e0b4e9aac0cccd2a4837846db74b90795",
+    "ACTIONPI_FIXES/manifest.json": "79dec377d8aed95fd4b421cb48401bf5734ff9c989ef884151cc3c0bef710a3c",
+    "STABLE_V119/settings.tar.gz": "fa5d9b7236eaf92b371333abf7af18bef6264120454f8d9e6abf3c54f2eb32f6",
+    "STABLE_V119/payload.json": "d70a968171abfc8e8bfc70dee76ba204b4b7ca6359e53bfed23c67b94c385502"
+  },
+  "added_or_updated_userdata": {
+    "system/easycast/easycast": "50d576becfada2dbd40f660cad7b84ca77a41a9f3b65e6257bcc55c1c7a66db3",
+    "system/easycast/run-easycast.sh": "1e36b17489e1d20bda12801415b982cc24d7c97b8d1de104b4dbd634d4806c7d",
+    "system/easycast/dvfs.py": "dd2ce1549a151dfd3cbbcd358a0827b5b77e3cd209eec29649eef78b7c184573",
+    "system/easycast/child.py": "463b10b288dd92804add4ec3d3ccefbce59fd2d593748f21d3bcb01539326209",
+    "system/easycast/profile/config/flycast/mappings/SDL_adc_gamepad.cfg": "f69627a854dd0fc6c0506b11a1cfc229e7c043781ee6e1a2e8ca8c7cd2733c45",
+    "system/easycast/profile/config/flycast/mappings/SDL_Keyboard.cfg": "756da234b8459f0a27b8e759ac0a4a387b4a86d58fadc576dcfc90cd523f37fc"
+  },
+  "easycast": true
 }

@@ -56,6 +56,12 @@ Open/close the Yaba Sanshiro standalone 1.20.51 GLES settings menu with **L3 (cl
 
 Use `action-pi-knulli-v1.0.8-r2.img.xz`, or `action-pi-knulli-v1.0.8-crc-ko-r2.img.xz` for the CRC edition, to receive the confirmed input fixes. Download r2 again if you have the earlier v1.0.8 image.
 
+## v1.0.10 — 2026-12-29
+
+- **Dreamcast → Flycast → easycast** adds EasyCast as an optional standalone emulator in the game's advanced settings. Existing Flycast choices remain available.
+- Vulkan rotates the game and menu together. Click **L3** for settings and use **SELECT+START** to exit. EasyCast has its own VMU and settings. Back up saves before switching emulators.
+- EasyCast uses six GPU clock steps on the tested board. The launcher restores the prior GPU policy and upper limit two seconds after detecting the Mali menu. CPU scheduling stays automatic.
+- The tester reported smooth gameplay at 1.5× and a successful return to the game list. Performance varies by scene and game.
 
 ## v1.0.9
 

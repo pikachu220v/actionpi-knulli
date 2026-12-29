@@ -58,3 +58,7 @@ Wi-Fi가 실패하면 그 부팅 상태를 유지한 채 tools/ActionPi-WiFi-Dia
 ## Ozone 또는 메뉴 시작 문제
 
 v1.0.1의 강제 SDL2 출력은 일반 코어의 Ozone을 막았고, 메뉴 guard에는 옛 BOOT 기대값이 남아 있었습니다. v1.0.2에서 두 경로를 수정했습니다. BOOT 파일만 임의 교체하거나 안전 검사를 지우지 말고 완성된 v1.0.2를 사용하세요. 이후 PortMaster 버전/개별 포트나 다른 하드웨어 문제까지 모두 해결한다는 뜻은 아닙니다.
+
+## v1.0.10 — 2026-12-29
+
+종료 문제가 있으면 드림캐스트에서 기존 flycast 코어를 선택하세요. 실행 기록은 /tmp/actionpi-easycast.log, 복원 기록은 /userdata/system/easycast/exit.log에 있습니다.

@@ -1,0 +1,10 @@
+{
+  "version": "v1.0.10",
+  "date": "2026-12-29",
+  "scope_en": "Hardware trial with a temporary menu entry confirmed game output, SELECT+START, exit code 0 and GPU restoration. Six steps were enabled. Clock transitions were not counted. Fresh SD boot and persistent registration on these final images await hardware testing.",
+  "scope_ko": "실기에서 임시 코어 등록으로 게임 화면·SELECT+START·종료 코드 0·GPU 설정 복원을 확인했습니다. 6단계 활성화 로그를 확인했고 클럭 전환 횟수는 측정하지 않았습니다. 최종 이미지의 새 SD 설치와 재부팅 후 항목 표시는 실기 확인 전입니다.",
+  "fresh_final_image_flash_tested": false,
+  "menu_persistence_after_reboot_tested": false,
+  "controlled_benchmark": false,
+  "hardware_trial_binary_sha256": "50d576becfada2dbd40f660cad7b84ca77a41a9f3b65e6257bcc55c1c7a66db3"
+}

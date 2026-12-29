@@ -1,0 +1,41 @@
+{
+  "version": "v1.0.10",
+  "edition": "standard",
+  "image": "action-pi-knulli-v1.0.10.img",
+  "bytes": 6069178368,
+  "sha256": "c49f2bfbdbfdf9f6a132666342ff5db644753479981ec268d3c4490a31db41d1",
+  "source_image": "action-pi-knulli-v1.0.9.img",
+  "source_sha256": "cef5a6a24dc71286cbf77698a7e0b86bbe096244b714c7a1a50cc075b581202b",
+  "changed_files": {
+    "ACTIONPI_FIXES/retroarch_rotation_launcher.py": "8718dc9ddcfcc723394f4707ce27014e0b4e9aac0cccd2a4837846db74b90795",
+    "ACTIONPI_FIXES/actionpi_ui_fixes.py": "01bf2c29e0a888786d3c97388db985a157acaf0e571ad17d526589fc602d2044",
+    "MALI_MENU_TRIAL/retroarch_rotation_launcher.py": "8718dc9ddcfcc723394f4707ce27014e0b4e9aac0cccd2a4837846db74b90795",
+    "ACTIONPI_FIXES/manifest.json": "79dec377d8aed95fd4b421cb48401bf5734ff9c989ef884151cc3c0bef710a3c",
+    "STABLE_V119/settings.tar.gz": "c4814fb0807c4175e0a6ab163439099ec7bfdaee5c596d586065e69c986e77ea",
+    "STABLE_V119/payload.json": "85545e6ca9d2ac23003b138f7d6e8ab74c78aebb90f5ac268421a21fe4f9e4fd"
+  },
+  "added_or_updated_userdata": {
+    "system/easycast/easycast": "50d576becfada2dbd40f660cad7b84ca77a41a9f3b65e6257bcc55c1c7a66db3",
+    "system/easycast/run-easycast.sh": "1e36b17489e1d20bda12801415b982cc24d7c97b8d1de104b4dbd634d4806c7d",
+    "system/easycast/dvfs.py": "dd2ce1549a151dfd3cbbcd358a0827b5b77e3cd209eec29649eef78b7c184573",
+    "system/easycast/child.py": "463b10b288dd92804add4ec3d3ccefbce59fd2d593748f21d3bcb01539326209",
+    "system/easycast/profile/config/flycast/mappings/SDL_adc_gamepad.cfg": "f69627a854dd0fc6c0506b11a1cfc229e7c043781ee6e1a2e8ca8c7cd2733c45",
+    "system/easycast/profile/config/flycast/mappings/SDL_Keyboard.cfg": "756da234b8459f0a27b8e759ac0a4a387b4a86d58fadc576dcfc90cd523f37fc"
+  },
+  "defaults": {
+    "language": "en_US",
+    "wifi_enabled": false,
+    "saved_wifi_credentials": false,
+    "telemetry_enabled": false
+  },
+  "checks": {
+    "unchanged_tar_members_preserved": true,
+    "crc_arcade_cores_preserved": false,
+    "kernel_mali_wifi_ppsspp_zram_unchanged": true,
+    "private_configuration_copied": false,
+    "unchanged_bytes_compared": 5927608320,
+    "old_images_unchanged": true,
+    "boot_and_userdata_payload_readback": true
+  },
+  "hardware_validation": "Hardware trial with a temporary menu entry confirmed game output, SELECT+START, exit code 0 and GPU restoration. Six steps were enabled. Clock transitions were not counted. Fresh SD boot and persistent registration on these final images await hardware testing."
+}

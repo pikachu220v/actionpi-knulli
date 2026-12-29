@@ -102,6 +102,10 @@ The user confirmed the latest standalone game buttons, D-pad, sticks, L3 menu an
 
 The user confirmed the START compatibility fix, followed by normal operation of the merged stick and D-pad input on the device. A focused host check covered held-source release ordering, diagonals, opposite directions, deadzone, inversion, disconnect, START preservation and bypass in true analog mode. Final r2 images have not been freshly flashed.
 
+## v1.0.10 — 2026-12-29
+
+Hardware trial with a temporary menu entry confirmed game output, SELECT+START, exit code 0 and GPU restoration. Six steps were enabled. Clock transitions were not counted. Fresh SD boot and persistent registration on these final images await hardware testing.
+
 ## v1.0.9 — 2026-11-03
 
 - **Flycast standalone now defaults to Vulkan:** the regular standalone entry launches the Action Pi build based on official Flycast v2.7. Existing RetroArch standard/VL/Xtreme cores remain available.

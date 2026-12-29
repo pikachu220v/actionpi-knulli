@@ -1,4 +1,4 @@
-# Action Pi Knulli v1.0.9
+# Action Pi Knulli v1.0.10
 
 ## English
 
@@ -6,11 +6,10 @@ Unofficial Knulli adaptation for the Helegaly Action Pi. Mali runs the menu and 
 
 ### What changed
 
-- **Flycast standalone now defaults to Vulkan:** the regular standalone entry launches the Action Pi build based on official Flycast v2.7. Existing RetroArch standard/VL/Xtreme cores remain available.
-- **User-reported performance:** in the games tried, the user reports performance on par with or better than the RetroArch cores. This is a hands-on assessment, not a controlled benchmark or a guarantee for every game.
-- **Press L3 (click the left analog stick) to open Flycast settings.** Game and menu output use the full-frame rotation correction; HOME returns to ES.
-- **Settings persist:** vibration-pack selection and other settings changed in Flycast survive exit and relaunch. Explicit ES settings take priority; the remaining app preferences and controller remaps are retained.
-- **GL fallback path retained:** the launcher includes the original GL path when the Vulkan payload is unavailable or explicitly disabled; switching back to GL was not separately tested in this final revision. Test-only Ports entries are excluded.
+- **Dreamcast → Flycast → easycast** adds EasyCast as an optional standalone emulator in the game's advanced settings. Existing Flycast choices remain available.
+- Vulkan rotates the game and menu together. Click **L3** for settings and use **SELECT+START** to exit. EasyCast has its own VMU and settings. Back up saves before switching emulators.
+- EasyCast uses six GPU clock steps on the tested board. The launcher restores the prior GPU policy and upper limit two seconds after detecting the Mali menu. CPU scheduling stays automatic.
+- The tester reported smooth gameplay at 1.5× and a successful return to the game list. Performance varies by scene and game.
 
 ### Installation
 
@@ -24,21 +23,23 @@ Brightness: **hold SELECT + Volume +/−**. Exit PPSSPP: **hold SELECT+START for
 
 ### Verification and technical documentation
 
-The user confirmed Vulkan gameplay, menu orientation, L3, HOME return and final settings persistence. The final Vulkan default/settings revision has not separately been confirmed after reboot, and final distribution images have not yet been flashed to another SD card.
+[EasyCast build and source](https://github.com/pikachu220v/actionpi-knulli/tree/v1.0.10/src/easycast)
 
-- [History](https://github.com/pikachu220v/actionpi-knulli/blob/v1.0.9/docs/HISTORY.md)
-- [Architecture](https://github.com/pikachu220v/actionpi-knulli/blob/v1.0.9/docs/ARCHITECTURE.md)
-- [Build and packaging](https://github.com/pikachu220v/actionpi-knulli/blob/v1.0.9/docs/BUILD.md)
-- [Published files](https://github.com/pikachu220v/actionpi-knulli/blob/v1.0.9/docs/PUBLIC_FILES.md)
-- [Sources and licenses](https://github.com/pikachu220v/actionpi-knulli/blob/v1.0.9/docs/SOURCES_AND_LICENSES.md)
-- [Installation](https://github.com/pikachu220v/actionpi-knulli/blob/v1.0.9/docs/RELEASE.md)
-- [Verification scope](https://github.com/pikachu220v/actionpi-knulli/blob/v1.0.9/docs/TESTING.md)
+Hardware trial with a temporary menu entry confirmed game output, SELECT+START, exit code 0 and GPU restoration. Six steps were enabled. Clock transitions were not counted. Fresh SD boot and persistent registration on these final images await hardware testing.
+
+- [History](https://github.com/pikachu220v/actionpi-knulli/blob/v1.0.10/docs/HISTORY.md)
+- [Architecture](https://github.com/pikachu220v/actionpi-knulli/blob/v1.0.10/docs/ARCHITECTURE.md)
+- [Build and packaging](https://github.com/pikachu220v/actionpi-knulli/blob/v1.0.10/docs/BUILD.md)
+- [Published files](https://github.com/pikachu220v/actionpi-knulli/blob/v1.0.10/docs/PUBLIC_FILES.md)
+- [Sources and licenses](https://github.com/pikachu220v/actionpi-knulli/blob/v1.0.10/docs/SOURCES_AND_LICENSES.md)
+- [Installation](https://github.com/pikachu220v/actionpi-knulli/blob/v1.0.10/docs/RELEASE.md)
+- [Verification scope](https://github.com/pikachu220v/actionpi-knulli/blob/v1.0.10/docs/TESTING.md)
 
 Board integration is based on [upstream Knulli's Action Pi board configuration](https://github.com/knulli-cfw/knulli-linux/tree/knulli-main/board/allwinner/a527/helegany-action-pi). This is an adaptation of an inherited image, not a complete from-source firmware build.
 
-Raw IMG: 6,069,178,368 bytes. SHA256: cef5a6a24dc71286cbf77698a7e0b86bbe096244b714c7a1a50cc075b581202b.
+Raw IMG: 6,069,178,368 bytes. SHA256: c49f2bfbdbfdf9f6a132666342ff5db644753479981ec268d3c4490a31db41d1.
 
-Yaba Sanshiro application source and build notes: [src/saturn-standalone](https://github.com/pikachu220v/actionpi-knulli/tree/v1.0.9/src/saturn-standalone); the matching full source archive is attached to this release.
+Yaba Sanshiro application source and build notes: [src/saturn-standalone](https://github.com/pikachu220v/actionpi-knulli/tree/v1.0.10/src/saturn-standalone); the matching full source archive is attached to this release.
 
 ---
 
@@ -48,11 +49,10 @@ Helegaly Action Pi용 비공식 Knulli 수정 배포판입니다. 같은 부팅�
 
 ### 수정 내역
 
-- **Flycast 스탠드얼론 Vulkan 기본 적용:** 평소 스탠드얼론 항목에서 공식 Flycast v2.7 기반 액션파이용 Vulkan 실행 파일을 사용합니다. 기존 RetroArch 일반·VL·Xtreme 코어도 유지합니다.
-- **사용자 실기 체감 기준, RetroArch 코어와 동등하거나 더 나은 성능**을 확인했습니다. 정식 동일 조건 벤치마크 결과나 모든 게임의 성능 보장을 뜻하지 않습니다.
-- **L3(왼쪽 아날로그 스틱 클릭)로 Flycast 설정 메뉴에 들어갑니다.** 게임과 자체 메뉴의 전체 화면 회전을 보정하고 HOME으로 ES에 복귀합니다.
-- **설정 유지 보완:** Flycast 안에서 고친 진동팩과 각종 설정을 종료·재실행 후에도 유지합니다. ES에서 명시한 옵션은 우선 적용하고, 나머지 앱 설정과 패드 재매핑은 보존합니다.
-- **GL 복구 경로 유지:** Vulkan 파일이 없거나 비활성화한 경우의 기존 GL 실행 분기를 유지합니다. 최종 수정판에서 GL로 되돌리는 전환 자체를 별도로 실기 재시험하지는 않았습니다. Ports 시험 항목은 포함하지 않습니다.
+- 드림캐스트 게임별 고급 설정에서 **에뮬레이터 Flycast → 코어 easycast**를 선택하면 EasyCast 스탠드얼론으로 실행됩니다. 기존 Flycast와 코어 선택지도 유지됩니다.
+- Vulkan으로 게임과 메뉴 방향을 보정했습니다. **L3**로 설정을 열고 **SELECT+START**로 종료합니다. EasyCast는 전용 메모리 카드(VMU)와 설정을 사용합니다. 기존 세이브는 전환 전에 백업하세요.
+- 시험 기기에서 GPU 6단계 자동 조절을 활성화했습니다. Mali 메뉴 복귀를 감지하고 2초 뒤 원래 GPU 정책과 클럭 상한을 복원합니다. CPU 코어 배치는 운영체제가 맡습니다.
+- 사용자가 1.5배 해상도에서 부드러운 구동과 게임 목록 복귀를 확인했습니다. 성능은 게임과 장면에 따라 달라집니다.
 
 ### 설치
 
@@ -66,20 +66,22 @@ Helegaly Action Pi용 비공식 Knulli 수정 배포판입니다. 같은 부팅�
 
 ### 검증 범위와 기술 문서
 
-사용자가 Vulkan 게임 실행·메뉴 방향·L3·HOME 복귀·최종 설정 지속성을 확인했습니다. 최종 Vulkan 기본/설정 보존 단계의 별도 재부팅 및 최종 배포 이미지의 새 SD 설치 확인은 아직 하지 않았습니다.
+[EasyCast 이식 자료](https://github.com/pikachu220v/actionpi-knulli/blob/v1.0.10/src/easycast/README.ko.md)
 
-- [작업 이력](https://github.com/pikachu220v/actionpi-knulli/blob/v1.0.9/docs/HISTORY.ko.md)
-- [작동 구조](https://github.com/pikachu220v/actionpi-knulli/blob/v1.0.9/docs/ARCHITECTURE.ko.md)
-- [빌드·이미지 제작](https://github.com/pikachu220v/actionpi-knulli/blob/v1.0.9/docs/BUILD.ko.md)
-- [공개 파일](https://github.com/pikachu220v/actionpi-knulli/blob/v1.0.9/docs/PUBLIC_FILES.ko.md)
-- [출처·라이선스](https://github.com/pikachu220v/actionpi-knulli/blob/v1.0.9/docs/SOURCES_AND_LICENSES.ko.md)
-- [설치 안내](https://github.com/pikachu220v/actionpi-knulli/blob/v1.0.9/docs/RELEASE.ko.md)
-- [검증 범위](https://github.com/pikachu220v/actionpi-knulli/blob/v1.0.9/docs/TESTING.ko.md)
+실기에서 임시 코어 등록으로 게임 화면·SELECT+START·종료 코드 0·GPU 설정 복원을 확인했습니다. 6단계 활성화 로그를 확인했고 클럭 전환 횟수는 측정하지 않았습니다. 최종 이미지의 새 SD 설치와 재부팅 후 항목 표시는 실기 확인 전입니다.
+
+- [작업 이력](https://github.com/pikachu220v/actionpi-knulli/blob/v1.0.10/docs/HISTORY.ko.md)
+- [작동 구조](https://github.com/pikachu220v/actionpi-knulli/blob/v1.0.10/docs/ARCHITECTURE.ko.md)
+- [빌드·이미지 제작](https://github.com/pikachu220v/actionpi-knulli/blob/v1.0.10/docs/BUILD.ko.md)
+- [공개 파일](https://github.com/pikachu220v/actionpi-knulli/blob/v1.0.10/docs/PUBLIC_FILES.ko.md)
+- [출처·라이선스](https://github.com/pikachu220v/actionpi-knulli/blob/v1.0.10/docs/SOURCES_AND_LICENSES.ko.md)
+- [설치 안내](https://github.com/pikachu220v/actionpi-knulli/blob/v1.0.10/docs/RELEASE.ko.md)
+- [검증 범위](https://github.com/pikachu220v/actionpi-knulli/blob/v1.0.10/docs/TESTING.ko.md)
 
 보드 구성은 상위 Knulli의 [Action Pi 보드 설정](https://github.com/knulli-cfw/knulli-linux/tree/knulli-main/board/allwinner/a527/helegany-action-pi)을 기반으로 했습니다. 기존 이미지를 수정한 배포판이며 모든 구성요소를 소스에서 완전히 재빌드한 펌웨어는 아닙니다.
 
-압축 해제 IMG: 6,069,178,368바이트. SHA256: cef5a6a24dc71286cbf77698a7e0b86bbe096244b714c7a1a50cc075b581202b.
+압축 해제 IMG: 6,069,178,368바이트. SHA256: c49f2bfbdbfdf9f6a132666342ff5db644753479981ec268d3c4490a31db41d1.
 
-야바산시로 소스·빌드 자료: [src/saturn-standalone](https://github.com/pikachu220v/actionpi-knulli/tree/v1.0.9/src/saturn-standalone). 정확히 대응하는 전체 수정 소스 묶음을 릴리스에 첨부했습니다.
+야바산시로 소스·빌드 자료: [src/saturn-standalone](https://github.com/pikachu220v/actionpi-knulli/tree/v1.0.10/src/saturn-standalone). 정확히 대응하는 전체 수정 소스 묶음을 릴리스에 첨부했습니다.
 
-Flycast standalone full source and build notes: [src/flycast-standalone-vulkan](https://github.com/pikachu220v/actionpi-knulli/tree/v1.0.9/src/flycast-standalone-vulkan). The corresponding full source asset is attached to this release.
+Flycast standalone full source and build notes: [src/flycast-standalone-vulkan](https://github.com/pikachu220v/actionpi-knulli/tree/v1.0.10/src/flycast-standalone-vulkan). The corresponding full source asset is attached to this release.
